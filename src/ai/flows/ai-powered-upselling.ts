@@ -48,7 +48,7 @@ Suggest 3 items that would complement the current order, providing a brief expla
 
 Current Order:
 {{#each items}}
-- {{quantity}} x {{name}} (${{price}})
+- {{quantity}} x {{name}} (\${{price}})
 {{/each}}
 `,
 });
